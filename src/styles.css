@@ -1,109 +1,111 @@
 :root {
-    --grid-unit: 1rem;
-    --border-radius-base: 0.5rem;
+  --grid-unit: 1rem;
+  --border-radius-base: 0.5rem;
 }
 
-[data-theme="light"] {
-    --bg-color: #ffffff;
-    --key-bg: #f0f0f0;
-    --key-hover: #e0e0e0;
-    --equal-bg: #4CAF50;
-    --text-color: #000000;
-    --shadow-color: rgba(0, 0, 0, 0.1);
+[data-theme='light'] {
+  --bg-color: #ffffff;
+  --key-bg: #f0f0f0;
+  --key-hover: #e0e0e0;
+  --equal-bg: #4caf50;
+  --text-color: #000000;
+  --shadow-color: rgba(0, 0, 0, 0.1);
 }
 
-[data-theme="dark"] {
-    --bg-color: #333333;
-    --key-bg: #444444;
-    --key-hover: #555555;
-    --equal-bg: #66bb6a;
-    --text-color: #ffffff;
-    --shadow-color: rgba(255, 255, 255, 0.1);
+[data-theme='dark'] {
+  --bg-color: #333333;
+  --key-bg: #444444;
+  --key-hover: #555555;
+  --equal-bg: #66bb6a;
+  --text-color: #ffffff;
+  --shadow-color: rgba(255, 255, 255, 0.1);
 }
 
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background-color: var(--bg-color);
-    color: var(--text-color);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 100vh;
-    transition: background-color 0.3s, color 0.3s;
+  font-family: Arial, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  transition:
+    background-color 0.3s,
+    color 0.3s;
 }
 
 .calculator {
-    background-color: var(--key-bg);
-    padding: var(--grid-unit);
-    border-radius: var(--border-radius-base);
-    box-shadow: 0 0 20px var(--shadow-color);
+  background-color: var(--key-bg);
+  padding: var(--grid-unit);
+  border-radius: var(--border-radius-base);
+  box-shadow: 0 0 20px var(--shadow-color);
 }
 
 .display {
-    width: 220px;
-    height: 60px;
-    background-color: var(--bg-color);
-    margin-bottom: var(--grid-unit);
-    padding: var(--grid-unit / 2);
-    border-radius: var(--border-radius-base);
-    font-size: 24px;
-    text-align: right;
-    overflow: hidden;
+  width: 220px;
+  height: 60px;
+  background-color: var(--bg-color);
+  margin-bottom: var(--grid-unit);
+  padding: calc(var(--grid-unit) / 2);
+  border-radius: var(--border-radius-base);
+  font-size: 24px;
+  text-align: right;
+  overflow: hidden;
 }
 
 .keys {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: var(--grid-unit / 2);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: calc(var(--grid-unit) / 2);
 }
 
 .key {
-    background-color: var(--key-bg);
-    border: none;
-    padding: var(--grid-unit);
-    border-radius: var(--border-radius-base);
-    cursor: pointer;
-    transition: background-color 0.3s;
+  background-color: var(--key-bg);
+  border: none;
+  padding: var(--grid-unit);
+  border-radius: var(--border-radius-base);
+  cursor: pointer;
+  transition: background-color 0.3s;
 }
 
 .key:hover {
-    background-color: var(--key-hover);
+  background-color: var(--key-hover);
 }
 
 .equal {
-    background-color: var(--equal-bg);
-    color: white;
+  background-color: var(--equal-bg);
+  color: white;
 }
 
 .clear {
-    background-color: #ff4444;
-    color: white;
+  background-color: #ff4444;
+  color: white;
 }
 
 .backspace {
-    background-color: #ff8c44;
-    color: white;
+  background-color: #ff8c44;
+  color: white;
 }
 
 .theme-toggle {
-    position: absolute;
-    top: 20px;
-    right: 20px;
-    padding: 10px;
-    border-radius: 50%;
-    border: none;
-    cursor: pointer;
-    background-color: var(--key-bg);
-    color: var(--text-color);
-    transition: transform 0.3s;
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  padding: 10px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  background-color: var(--key-bg);
+  color: var(--text-color);
+  transition: transform 0.3s;
 }
 
 .theme-toggle:hover {
-    transform: rotate(360deg);
+  transform: rotate(360deg);
 }

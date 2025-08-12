@@ -11,5 +11,12 @@
       "ecmaVersion": "latest",
       "sourceType": "module"
     },
-    "rules": {}
+    "overrides": [
+      {
+        "files": ["*.css"],
+        "rules": {
+          "no-undef": "off"
+        }
+      }
+    ]
   }

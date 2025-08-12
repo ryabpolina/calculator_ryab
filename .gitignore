@@ -1,0 +1,22 @@
+# Node.js и npm файлы
+node_modules/
+package-lock.json
+
+# Webpack файлы
+dist/
+dist/**/*
+
+# ESLint файлы
+.eslintcache
+
+# Операционная система
+.DS_Store
+Thumbs.db
+
+# Локальные файлы
+.env
+.env.local
+
+# Логи
+*.log
+npm-debug.log*
